@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f0f4ff, #f9fbff);
+}
+
+/* MAIN CARD */
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1f2937;
+}
+
+/* FILE INPUT */
+input[type="file"] {
+    display: block;
+    margin: 0 auto 25px auto;
+    padding: 8px;
+    border: 1px solid #c7d2fe;
+    border-radius: 8px;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.tabs button {
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.tabs button:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+.tabs button.active {
+    background: #1d4ed8;
+    box-shadow: 0 6px 15px rgba(29, 78, 216, 0.3);
+}
+
+/* TAB CONTENT */
+.tab {
+    display: none;
+}
+
+.tab.active {
+    display: block;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+/* INPUTS */
+input[type="text"],
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dbeafe;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+/* OUTPUT BOX */
+pre {
+    background: #f8fafc;
+    border-left: 5px solid #2563eb;
+    padding: 16px;
+    border-radius: 10px;
+    white-space: pre-wrap;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #111827;
+}
+
+/* LOADING */
+.loading {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* FOOTER (optional but nice) */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #6b7280;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: #f4f7fb;
+}
+
+.container {
+    flex: 1;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    color: #666;
+}
+.tabs button.active {
+    background-color: #2563eb;
+    color: white;
+}

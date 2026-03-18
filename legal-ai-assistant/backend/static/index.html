@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI-Powered Legal Assistant</title>
+
+    <!-- FastAPI static CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- MAIN WRAPPER -->
+<div class="container">
+
+    <h1>AI-Powered Legal Assistant</h1>
+
+    <!-- FILE UPLOAD -->
+    <div class="section">
+        <input type="file" id="fileInput" accept=".pdf">
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs">
+        <button type="button" onclick="showTab('summary')">Summary</button>
+        <button type="button" onclick="showTab('qa')">Q&amp;A</button>
+        <button type="button" onclick="showTab('risks')">Risks</button>
+        <button type="button" onclick="showTab('clause')">Clause Generator</button>
+    </div>
+
+    <!-- ================= SUMMARY TAB ================= -->
+    <div id="summary" class="tab active">
+        <h3 class="section-title">📄 Document Summary</h3>
+        <button type="button" onclick="getSummary()">Generate Summary</button>
+        <pre id="summaryResult">Upload a document and generate summary.</pre>
+    </div>
+
+    <!-- ================= Q&A TAB ================= -->
+    <div id="qa" class="tab">
+        <h3 class="section-title">❓ Ask Questions</h3>
+        <input
+            type="text"
+            id="questionInput"
+            placeholder="Ask a legal question"
+        >
+        <button type="button" onclick="askQuestion()">Ask</button>
+        <pre id="qaResult">Ask questions based on the document.</pre>
+    </div>
+
+    <!-- ================= RISKS TAB ================= -->
+    <div id="risks" class="tab">
+        <h3 class="section-title">⚠️ Risk Analysis</h3>
+        <button type="button" onclick="getRisks()">Analyze Risks</button>
+        <pre id="riskResult">Analyze potential risks in the document.</pre>
+    </div>
+
+    <!-- ================= CLAUSE TAB ================= -->
+    <div id="clause" class="tab">
+        <h3 class="section-title">🧩 Clause Generator</h3>
+        <select id="clauseType">
+            <option value="termination">Termination Clause</option>
+            <option value="payment">Payment Clause</option>
+            <option value="governing_law">Governing Law Clause</option>
+        </select>
+        <button type="button" onclick="generateClause()">Generate Clause</button>
+        <pre id="clauseResult">Generate a clause based on the document.</pre>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<!--<footer class="footer">
+    © 2026 AI-Powered Legal Assistant | Final Year Project
+</footer>-->
+
+<!-- FastAPI static JS -->
+<script src="/static/script.js"></script>
+</body>
+<footer class="footer">
+    © 2026 AI-Powered Legal Assistant | Final Year Project
+</footer>
+</html>

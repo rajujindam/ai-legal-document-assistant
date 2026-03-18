@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+python-docx
+spacy
+transformers
+torch
+sentencepiece
+openai
+sentence-transformers
+scikit-learn
+numpy
